@@ -16,9 +16,9 @@ Accsoon SEE가 실행되면 Accsoon 송신기 네트워크를 감지해 로컬 D
 * 메뉴바 상태 표시
 * 관리자 권한 Helper를 통한 안전한 DNS 설정 및 복구
 
-**첫 실행 시 안내**  
-Accsoon DNS Helper는 DNS 설정을 안전하게 변경·복원하기 위해 **관리자 권한 승인**이 필요합니다.  
-또한 macOS의 **로그인 항목 및 백그라운드 앱 허용**에서 Accsoon DNS Helper를 활성화해야 합니다.
+**첫 실행 시**
+- Accsoon DNS Helper는 DNS 설정을 안전하게 변경·복원하기 위해 **관리자 권한 승인**이 필요합니다.  
+- 또한 macOS의 **로그인 항목 및 백그라운드 앱 허용**에서 Accsoon DNS Helper를 활성화해야 합니다.
 
 ### 사용 방법
 
@@ -58,8 +58,8 @@ Key features:
 * Safe DNS configuration and recovery through a privileged helper
 
 **First Launch**  
-Accsoon DNS Helper requires **administrator authorization** to safely modify and restore DNS settings.  
-You must also allow Accsoon DNS Helper under macOS **Login Items & Background Apps** so its helper service can run properly.
+- Accsoon DNS Helper requires **administrator authorization** to safely modify and restore DNS settings.  
+- You must also allow Accsoon DNS Helper under macOS **Login Items & Background Apps** so its helper service can run properly.
 
 ### How to Use
 
