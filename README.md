@@ -31,6 +31,12 @@ Accsoon SEE는 화면을 닫거나 종료 명령을 실행한 뒤에도 내부 �
 Accsoon DNS Helper는 SEE 세션이 완전히 종료된 것을 확인한 후 DNS를 원래 설정으로 복원합니다.  
 따라서 SEE 종료 직후 잠시 DNS Resolver가 `Active`로 표시되는 것은 정상입니다.
 
+
+**팁**  
+Accsoon SEE 앱 없이 **독립적으로 영상 프리뷰, Syphon 출력, DNS Helper 기능을 통합해 사용할 수 있는 `Accsoon Bridge` 앱**은 아래 GitHub에서 받을 수 있습니다.
+
+[https://github.com/yoons100/Accsoon-Bridge](https://github.com/yoons100/Accsoon-Bridge)
+
 ---
 
 ## Accsoon DNS Helper
@@ -65,5 +71,11 @@ You must also allow Accsoon DNS Helper under macOS **Login Items & Background Ap
 Accsoon SEE may take approximately **30–40 seconds** to fully close its internal session and main process after the window is closed or the app is asked to quit.  
 Accsoon DNS Helper waits until the SEE session has completely ended before restoring the original DNS configuration.  
 Therefore, it is normal for the DNS Resolver to remain `Active` briefly after closing SEE.
+
+**Tip**  
+If you prefer a standalone solution without using the Accsoon SEE app, **`Accsoon Bridge` combines video preview, Syphon output, and DNS Helper functionality in a single application.**
+
+Available on GitHub:
+[https://github.com/yoons100/Accsoon-Bridge](https://github.com/yoons100/Accsoon-Bridge)
 
 ---
