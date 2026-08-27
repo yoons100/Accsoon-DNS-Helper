@@ -1,3 +1,5 @@
+![Platform](https://img.shields.io/badge/platform-MacOS-6d9fba) [![Release](https://img.shields.io/badge/Release-V1.0-fc1ba6)](https://github.com/yoons100/Accsoon-DNS-Helper/releases) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/yoons100/Accsoon-DNS-Helper/blob/main/LICENSE)
+
 ## Accsoon DNS Helper
 
 **Accsoon DNS Helper**는 macOS에서 Accsoon SEE를 사용할 때 네트워크 안정성을 보조하기 위한 DNS 유틸리티입니다.
