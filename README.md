@@ -2,6 +2,8 @@
 
 ## Accsoon DNS Helper
 
+<img width="1321" height="594" alt="dns" src="https://github.com/user-attachments/assets/6b61f743-1d3b-47fc-96ce-2247a2e648c6" />
+
 **Accsoon DNS Helper**는 macOS에서 Accsoon SEE를 사용할 때 네트워크 안정성을 보조하기 위한 DNS 유틸리티입니다.
 
 Accsoon SEE가 실행되면 Accsoon 송신기 네트워크를 감지해 로컬 DNS Resolver를 자동으로 활성화하고, SEE 사용이 끝나면 기존 DNS 설정을 자동으로 복원합니다.
