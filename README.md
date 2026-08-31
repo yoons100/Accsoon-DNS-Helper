@@ -22,6 +22,9 @@ Accsoon SEE가 실행되면 Accsoon 송신기 네트워크를 감지해 로컬 D
 - Accsoon DNS Helper는 DNS 설정을 안전하게 변경·복원하기 위해 **관리자 권한 승인**이 필요합니다.  
 - 또한 macOS의 **로그인 항목 및 백그라운드 앱 허용**에서 Accsoon DNS Helper를 활성화해야 합니다.
 
+<img width="827" height="673" alt="dns_setup" src="https://github.com/user-attachments/assets/de8bfde3-b472-4aea-8a56-e2cd7cdec825" />
+
+
 ### 사용 방법
 
 1. `Accsoon DNS Helper.app`을 **Applications 폴더**에 설치하고 실행합니다.
